@@ -1,0 +1,218 @@
+.banner {
+    background-color: rgb(31, 31, 31);
+    color: rgb(237, 236, 235);
+    padding: 60px 0px;
+    height: 85vh;
+}
+
+.left {
+    position: relative;
+}
+
+.left img {
+    margin-left: 100px;
+}
+
+.left .circle {
+    position: absolute;
+    z-index: 3;
+    left: -8.6%;
+    top: -80px;
+}
+
+.left .pass {
+    position: absolute;
+    z-index: 1;
+}
+
+.left .logo {
+    position: absolute;
+    z-index: 2;
+    width: 100px;
+    left: -16%;
+    top: -20px;
+}
+
+.name {
+    font-size: 60px;
+    letter-spacing: 20px;
+    font-family: 'name';
+    font-weight: 900;
+}
+
+.banner-wrapper .right>p:nth-child(2) {
+    font-weight: 300;
+    letter-spacing: 27px;
+    opacity: 0.6;
+}
+
+.banner-wrapper .right>p:nth-child(3) {
+    text-align: justify;
+    margin-top: 30px;
+    line-height: 26px;
+    letter-spacing: 1px;
+    opacity: 0.9;
+    font-size: 15px;
+}
+
+/* media query section */
+@media (max-width:1000px) {
+
+    .left .circle {
+        position: absolute;
+        z-index: 3;
+        left: -8.6%;
+        top: -80px;
+    }
+
+    .left .pass {
+        position: absolute;
+        z-index: 1;
+        width: 300px;
+        right: 100px;
+    }
+
+    .left .logo {
+        position: absolute;
+        z-index: 2;
+        width: 100px;
+        left: -16%;
+        top: -20px;
+    }
+
+    .right .name {
+        font-size: 45px;
+        letter-spacing: 10px;
+        font-family: 'name';
+        font-weight: 800;
+    }
+
+    .banner-wrapper .right>p:nth-child(2) {
+        font-weight: 300;
+        letter-spacing: 16px;
+        opacity: 0.6;
+    }
+
+    .banner-wrapper .right>p:nth-child(3) {
+        text-align: justify;
+        margin-top: 30px;
+        line-height: 26px;
+        letter-spacing: 1px;
+        opacity: 0.9;
+        font-size: 13px;
+        padding-right: 20px;
+    }
+}
+
+@media (max-width:992px) {
+     .left .pass {
+        position: absolute;
+        z-index: 1;
+        width: 250px;
+        right: 100px;
+    }
+    
+    .left .logo {
+        position: absolute;
+        z-index: 2;
+        width: 100px;
+        left: -50%;
+        top: -20px;
+    }
+      .left .circle {
+        position: absolute;
+        z-index: 3;
+        left: -35%;
+        top: -80px;
+    }
+}
+
+@media (max-width:963px) {
+    .left .pass {
+        position: absolute;
+        z-index: 1;
+        width: 200px;
+        right: 100px;
+    }
+    
+    .left .logo {
+        position: absolute;
+        z-index: 2;
+        width: 100px;
+        left: -36%;
+        top: -20px;
+    }
+      .left .circle {
+        position: absolute;
+        z-index: 3;
+        left: -23%;
+        top: -80px;
+    }
+}
+
+@media (max-width:768px) {
+    .banner{
+        height: 100vh;
+    }
+    .right{
+        padding-top: 300px;
+        padding-left: 20px;
+        padding-right: 10px;
+        text-align: center;
+    }
+  
+      .left .pass {
+        position: absolute;
+        z-index: 1;
+        width: 240px;
+        right: 25%;
+    }
+    
+    .left .logo {
+        position: absolute;
+        z-index: 2;
+        width: 100px;
+        left: -14%;
+        top: -20px;
+    }
+      .left .circle {
+        position: absolute;
+        z-index: 3;
+        left: -5%;
+        top: -80px;
+    }
+}
+
+@media (max-width:438px) {
+     .left .logo {
+        position: absolute;
+        z-index: 2;
+        width: 55px;
+        left: -17%;
+        top: -27px;
+    }
+    
+      .left .pass {
+        position: absolute;
+        z-index: 1;
+        width: 240px;
+        right: 20%;
+    }
+}
+
+@media (max-width:393px) {
+     .left .logo {
+        position: absolute;
+        z-index: 2;
+        width: 55px;
+        left: -19%;
+        top: -27px;
+    }
+    
+      .left .pass {
+        position: absolute;
+        z-index: 1;
+        width: 240px;
+        right: 20%;
+    }
+}

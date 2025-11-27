@@ -1,0 +1,40 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+/* for abishake name */
+@font-face {
+  font-family: 'name';
+  src: url('../src/assets/fonts/zeniq/Zeniq.ttf');
+}
+
+/* for other headings h2 and h5 */
+@font-face {
+  font-family: 'name2';
+  src: url('../src/assets/fonts/Criteria-CF/Demo_Fonts/Fontspring-DEMO-criteriacf-extrabold.otf');
+}
+
+/* for other headings h3 and h4 */
+@font-face {
+  font-family: 'name3';
+  src: url('../src/assets/fonts/Revelstoke/Revelstoke/Revelstoke\ Bold.otf');
+}
+
+
+/* google font */
+p,li,a{
+ font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2,h5{
+  font-family: 'name2';
+}
+h3,h4{
+  font-family: 'name3';
+}
+
+

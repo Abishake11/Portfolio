@@ -1,0 +1,33 @@
+import './card2.css';
+import img from '../assets/Images/bis.png'
+
+function Card2() {
+    return (
+        <>
+            <section id="card1" class="card">
+                <svg
+                    viewBox="0 0 16 16"
+                    class="bi bi-image-fill"
+                    fill="currentColor"
+                    height="40"
+                    width="40"
+                    xmlns="http://www.w3.org/2000/svg"
+                >
+                    <path
+                        d="M.002 3a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-12a2 2 0 0 1-2-2V3zm1 9v1a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5l-3.777-1.947a.5.5 0 0 0-.577.093l-3.71 3.71-2.66-1.772a.5.5 0 0 0-.63.062L1.002 12zm5-6.5a1.5 1.5 0 1 0-3 0 1.5 1.5 0 0 0 3 0z"
+                    ></path>
+                </svg>
+                <img src={img} alt="" width="100%"/>
+                <div class="card__content">
+                    <p class="card__title">Bismi leathers</p>
+                    <p class="card__description">
+                        Developed a responsive website for Bismi Leathers, a professional leather manufacturing company, using HTML, CSS, and JavaScript. Focused on creating a clean, modern layout with smooth navigation and optimized performance. The site delivers a fully responsive user experience across all devices.
+                    </p>
+                </div>
+            </section>
+
+        </>
+    )
+}
+
+export default Card2
